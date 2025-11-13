@@ -1,0 +1,30 @@
+[
+  {
+    "firstname": "Sofiya",
+    "surname": "Patel",
+    "email": "sofiyapatel2004@gmail.com",
+    "phone": "9930007030",
+    "country": "India",
+    "city": "mumbai"
+  },
+  {
+    "firstname": "abc",
+    "surname": "xyz",
+    "email": "abc12@gmail.com",
+    "phone": "9930007080",
+    "country": "india",
+    "city": "mumbai"
+  },
+  {
+    "enquiryType": "Student",
+    "grade": "Undergraduate",
+    "board": "State Board",
+    "firstName": "fouziya",
+    "surname": "kacchi",
+    "country": "India",
+    "city": "mumbai",
+    "phone": "9930007090",
+    "email": "fou12@gmail.com",
+    "consent": true
+  }
+]
